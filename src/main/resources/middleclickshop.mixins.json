@@ -1,0 +1,11 @@
+{
+    "required": true,
+    "package": "com.middleclickshop.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "client": [
+        "InventoryMenuScreenMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

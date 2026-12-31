@@ -1,0 +1,25 @@
+{
+    "schemaVersion": 1,
+    "id": "${id}",
+    "version": "${version}",
+    "name": "${name}",
+    "description": "Left click acts as middle click in item shops and upgrade menus, on any server.",
+    "authors": [
+        "brownie"
+    ],
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.middleclickshop.MiddleClickShop"
+        ]
+    },
+    "mixins": [
+        "middleclickshop.mixins.json"
+    ],
+    "depends": {
+        "minecraft": "1.8.9",
+        "fabricloader": ">=0.17",
+        "oneconfigv1": ">=1.6.0"
+    }
+}
